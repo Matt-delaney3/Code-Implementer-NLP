@@ -1,0 +1,14 @@
+seed: 42
+train:
+  lang_train: en
+  n_train: 200
+  epochs: 1
+  batch_size: 2
+  lr: 2e-4
+  out_dir: runs/demo
+  max_prefix_len: 256
+  max_target_len: 32
+
+eval:
+  langs: [en, sw, bn, ja]
+  n_eval: 50
